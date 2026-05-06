@@ -3,7 +3,9 @@ async function createItem(name, price, quant){
         name,
         price,
         quant,
-        sub_total: () => price * quant,
+        sub_total() {
+            return this.price * this.quant
+        }
     }
 }
 
